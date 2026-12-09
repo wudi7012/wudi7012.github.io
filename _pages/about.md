@@ -4,7 +4,7 @@ title: ""
 excerpt: ""
 author_profile: true
 # Update this date whenever the homepage content changes.
-last_modified_at: "2026-11-03"
+last_modified_at: "2026-12-09"
 redirect_from: 
   - /about/
   - /about.html
@@ -33,6 +33,7 @@ Specifically, it includes:
 
 
 # 🔥 News
++ 🏆 2026.11: Honored to receive the **Huawei Scholarship** at Tongji University.
 + 🚀 2026.6: Excited to join the [HKU Agentic Intelligence Lab](https://agentic-intelligence-lab.org/) for a summer research internship!
 + 🎉 2026.4: One first-author paper has been accepted by **ACL 2026 Main Track** about Embodied Task Planning and RL Post-Training.
 + 🏆 2025.9: Honored to receive the **National Scholarship for Graduate Students** at Tongji University (ranked 1st out of 63).
